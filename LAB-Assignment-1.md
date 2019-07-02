@@ -1,9 +1,9 @@
 # Python and Deep learning programming LAB-1
 
 ### Team members
-Sindhusha Tiyyagura       
-Pradeepika Kolluru        
-Sravan Kumar Pagadala    
+Sindhusha Tiyyagura    CLASS ID: 37   
+Pradeepika Kolluru        CLASS ID: 15
+Sravan Kumar Pagadala    CLASS ID: 31
 
 ## Introduction
 This report is about python and machine learning basic concepts
