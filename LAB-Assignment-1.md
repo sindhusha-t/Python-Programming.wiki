@@ -70,3 +70,46 @@ We have created five classes Flight, passenger, Employee, Fare, Baggage, Ticket.
 ![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(191).png)
 ### Output
 ![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(192).png)
+
+
+## Problem - 5 : Comparing Different Classifications accuracy
+### Approach
+* Importing all required libraries
+* Loading telecom customer details dataset using pandas library
+* Replacing empty values in the Total Charges column with the NaN value and then dropping the fields with NaN value.
+* dropping Customer ID column which is not necessary for classification as it a random number.
+* Finding the correlation of each feature with other all features and plotting the heat map graph which shows the correlation with different shades of colors
+* dropping all the columns which are having very less correlation
+* converting all object datatypes ( categorical) to the numerical data type.
+* Based on RFE feature selection ranking splitting the dataset into train and test dataset.
+* Applying 3 different models and training the models with X_train and Y-train datasets.
+* predicting the ouput y_predict for all 3 models.
+* Using the y_predict and y_test data -> calculating the accuracy score provided by the metric sklearn library.
+* After evaluating the scores -> kNN has 0.7 accuracy
+* SVM linear has 1 accuracy score.
+* where as naive bayes classification has 1 accuracy score.
+### Workflow
+![](https://github.com/sindhusha-t/Python-Programming/raw/master/LAB-1/screenshots/Task-5%20Classification/code.PNG)
+### Output
+![](https://github.com/sindhusha-t/Python-Programming/raw/master/LAB-1/screenshots/Task-5%20Classification/Task-5%20output%20-1.png)
+![](https://github.com/sindhusha-t/Python-Programming/raw/master/LAB-1/screenshots/Task-5%20Classification/task-5%20output.PNG)
+
+
+## Problem - 5 : Comparing Different Classifications accuracy
+### Approach
+* Importing all required libraries
+* Loading College details dataset using pandas library
+* Splitting the features/columns based on indexes
+* printing the null values in the dataset for any column
+* replacing the null values with the mean value
+* Splitting the dataset and Applying the K means clustering on the dataset.
+* predicting the test data using the build/trained model.
+* Using the predicted score finding the Silhoutte score where it was 0.59 score. 
+* elbow method shows that k=2 value is the number of cluster from the elbow graph.
+### Workflow
+![](https://github.com/sindhusha-t/Python-Programming/raw/master/LAB-1/screenshots/Task-6%20Clustering/code.PNG)
+### Output
+![](https://github.com/sindhusha-t/Python-Programming/raw/master/LAB-1/screenshots/Task-6%20Clustering/output-1.png)
+![](https://github.com/sindhusha-t/Python-Programming/raw/master/LAB-1/screenshots/Task-6%20Clustering/output-2.png)
+![](https://github.com/sindhusha-t/Python-Programming/raw/master/LAB-1/screenshots/Task-6%20Clustering/output-3.png)
+![](https://github.com/sindhusha-t/Python-Programming/raw/master/LAB-1/screenshots/Task-6%20Clustering/Task-6%20output.PNG)
