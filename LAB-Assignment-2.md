@@ -106,10 +106,12 @@ The accuracy for CNN is more on performing the tests with reuters dataset.
 
 ## Problem-6 : Implementing image Classification using CNN model.   
 ### Approach 
-
+1) We have selected monkey species dataset.
+2) Dataset contains images in the training folder and validation folder.
+3) 
 ### Workflow
 ### Output
 
 
 # Source code:
-
+https://github.com/sindhusha-t/Python-Programming/tree/master/LAB-2%20without%20datasets
